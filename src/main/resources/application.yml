@@ -1,0 +1,17 @@
+server:
+  port: 8080
+
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/examen_db  # Cambiar a PostgreSQL
+    username: postgres
+    password: 1234
+    driver-class-name: org.postgresql.Driver  # Cambiar al driver de PostgreSQL
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+logging:
+  level:
+    org.hibernate.SQL: DEBUG
