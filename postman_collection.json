@@ -1,0 +1,124 @@
+{
+  "info": {
+    "name": "Examen API Collection",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_postman_variable_scope": "environment",
+    "_postman_exported_at": "2025-11-20T00:00:00.000Z"
+  },
+  "item": [
+    {
+      "name": "Cliente",
+      "item": [
+        {
+          "name": "Get All Clientes",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/cliente",
+              "host": ["{{base_url}}"],
+              "path": ["api", "cliente"]
+            }
+          }
+        },
+        {
+          "name": "Create Cliente",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"nombre\": \"Juan Perez\",\n  \"telefono\": 123456789\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/api/cliente",
+              "host": ["{{base_url}}"],
+              "path": ["api", "cliente"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Pedido",
+      "item": [
+        {
+          "name": "Get All Pedidos",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/pedido",
+              "host": ["{{base_url}}"],
+              "path": ["api", "pedido"]
+            }
+          }
+        },
+        {
+          "name": "Create Pedido",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"numeroMesa\": 5,\n  \"cliente\": {\"id\": 1},\n  \"plato\": {\"id\": 1}\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/api/pedido",
+              "host": ["{{base_url}}"],
+              "path": ["api", "pedido"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Plato",
+      "item": [
+        {
+          "name": "Get All Platos",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/plato",
+              "host": ["{{base_url}}"],
+              "path": ["api", "plato"]
+            }
+          }
+        },
+        {
+          "name": "Create Plato",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"nombre\": \"Ceviche\",\n  \"precio\": 25.5\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/api/plato",
+              "host": ["{{base_url}}"],
+              "path": ["api", "plato"]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
